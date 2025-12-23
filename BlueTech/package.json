@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "@mui/x-data-grid": "^8.0.0",
+    "axios": "^1.8.3"
+  },
+  "devDependencies": {
+    "@types/raf": "^3.4.3",
+    "@types/trusted-types": "^2.0.7"
+  }
+}
