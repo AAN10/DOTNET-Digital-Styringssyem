@@ -23,6 +23,9 @@ Dette skal bidra til å:
 - frigjøre tid for operatører og ledelse
 - gi bedre beslutningsgrunnlag gjennom historiske data og rapporter
 
+<img width="1905" height="913" alt="image" src="https://github.com/user-attachments/assets/59479816-3e39-4230-8190-9eefb604f22c" />
+
+
 ## Funksjonalitet
 
 Løsningen støtter blant annet:
