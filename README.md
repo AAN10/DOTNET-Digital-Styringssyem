@@ -1,6 +1,8 @@
 # BlueTech – Digitalisering av produksjon og energiforvaltning
 
 Bacheloroppgave ved Universitetet i Sørøst-Norge (USN), gjennomført i samarbeid med Bouvet.
+<img width="1901" height="889" alt="image" src="https://github.com/user-attachments/assets/c9a5f72a-c564-4554-8d02-eaa593a46e3d" />
+
 
 ## Om prosjektet
 
